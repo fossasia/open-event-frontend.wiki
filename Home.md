@@ -1,2 +1,1 @@
-Welcome to the open-event-frontend wiki!
-
+## Welcome to the open-event-frontend wiki! 😄 ##
