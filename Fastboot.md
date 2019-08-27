@@ -1,1 +1,0 @@
-Open Event frontend uses Fastboot for the production environment.
